@@ -10,12 +10,12 @@ import {
 } from "@/components/ui/dialog";
 
 const offers = [
-  { name: "Black Friday 60 Day Unlimited Membership", price: "$299 for 60 days", href: "https://momence.com/m/972253" },
-  { name: "Black Friday Combined 5 Class Pack", price: "$38 for 2 credits", href: "https://momence.com/m/978306" },
-  { name: "Black Friday Combined 5 Class Pack", price: "$125 for 5 credits", href: "https://momence.com/m/968453" },
+  { name: "Cyber Monday 60 Day Unlimited Membership", price: "$299 for 60 days", href: "https://momence.com/m/972253" },
+  { name: "Cyber Monday Combined 5 Class Pack", price: "$38 for 2 credits", href: "https://momence.com/m/978306" },
+  { name: "Cyber Monday Combined 5 Class Pack", price: "$125 for 5 credits", href: "https://momence.com/m/968453" },
 ];
 
-const BlackFridayPopup = () => {
+const CyberMondayPopup = () => {
   const [open, setOpen] = useState(true);
 
   return (
@@ -27,14 +27,14 @@ const BlackFridayPopup = () => {
         <div className="bg-sage px-8 py-7 text-center text-cream sm:px-10">
           <DialogHeader className="mt-3 space-y-0">
             <DialogTitle className="font-display text-4xl font-light leading-tight sm:text-5xl">
-              Black Friday
+              Cyber Monday
             </DialogTitle>
           </DialogHeader>
           <div className="mx-auto mt-4 h-px w-12 bg-cream/50" />
         </div>
 
         <div className="px-8 pb-8 pt-7 text-center sm:px-10 sm:pb-10">
-          <DialogDescription className="sr-only">Black Friday memberships and class pack offers</DialogDescription>
+          <DialogDescription className="sr-only">Cyber Monday memberships and class pack offers</DialogDescription>
           <div className="space-y-4">
             {offers.map((offer) => (
               <div key={offer.href} className="rounded-xl border border-sage/20 p-4">
@@ -56,4 +56,4 @@ const BlackFridayPopup = () => {
   );
 };
 
-export default BlackFridayPopup;
+export default CyberMondayPopup;

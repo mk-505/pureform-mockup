@@ -1,5 +1,5 @@
 import Navbar from "@/components/Navbar";
-import BlackFridayPopup from "@/components/BlackFridayPopup";
+import CyberMondayPopup from "@/components/CyberMondayPopup";
 import HeroSection from "@/components/HeroSection";
 import AboutSection from "@/components/AboutSection";
 import ClassesSection from "@/components/ClassesSection";
@@ -15,7 +15,7 @@ import ReviewsSection from "@/components/ReviewsSection";
 
 const Index = () => (
   <div className="min-h-screen">
-    <BlackFridayPopup />
+    <CyberMondayPopup />
     <Navbar />
     <HeroSection />
     <AboutSection />
